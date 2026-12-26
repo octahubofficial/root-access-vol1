@@ -1,0 +1,111 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: OctaHub Docs
+  structure:
+    - type: section
+      key: section-1
+      title: Utangulizi | Overview
+      path: home
+      description: ""
+      icon: house
+      default: true
+      children:
+        - type: space
+          key: space-1
+          title: Utangulizi | Overview
+          path: home
+          default: true
+          content:
+            directory: ./home
+    - type: section
+      key: section-2
+      title: "Moduli ya 1: Utangulizi wa Cybersecurity na Linux"
+      path: root-access
+      description: Mwongozo wa vitendo wa Linux Terminal & Ethical Hacking (Moduli 1 - 6 | Masomo 12) | Practical Hands-On Playbook
+      icon: book-blank
+      children:
+        - type: space
+          key: space-2
+          title: "Moduli ya 1: Utangulizi wa Cybersecurity na Linux"
+          path: documentation
+          default: true
+          content:
+            directory: ./root-access/documentation
+    - type: section
+      key: section-3
+      title: "Moduli ya 2: Mfumo wa Mafaili wa Linux (File System)"
+      path: moduli-ya-2-mfumo-wa-mafaili-wa-linux-file-system
+      description: ""
+      children:
+        - type: space
+          key: space-3
+          title: "Moduli ya 2: Mfumo wa Mafaili wa Linux (File Syste"
+          path: moduli-ya-2-mfumo-wa-mafaili-wa-linux-file-syste
+          default: true
+          content:
+            directory: ./moduli-ya-2-mfumo-wa-mafaili-wa-linux-file-system/moduli-ya-2-mfumo-wa-mafaili-wa-linux-file-syste
+    - type: section
+      key: section-4
+      title: "Moduli ya 3: Kutengeneza, Kusoma, na Kufuta Mafaili (File Operations)"
+      path: moduli-ya-3-kutengeneza-kusoma-na-kufuta-mafaili-file-operations
+      description: ""
+      children:
+        - type: space
+          key: space-4
+          title: "Moduli ya 3: Kutengeneza, Kusoma, na Kufuta Mafail"
+          path: moduli-ya-3-kutengeneza-kusoma-na-kufuta-mafail
+          default: true
+          content:
+            directory: ./moduli-ya-3-kutengeneza-kusoma-na-kufuta-mafaili-file-operations/moduli-ya-3-kutengeneza-kusoma-na-kufuta-mafail
+    - type: section
+      key: section-5
+      title: "Moduli ya 4: Usimamizi wa Watumiaji na Ruhusa za Kiusalama (Users & Permissions)"
+      path: moduli-ya-4-usimamizi-wa-watumiaji-na-ruhusa-za-kiusalama-users-and-permissions
+      description: ""
+      children:
+        - type: space
+          key: space-5
+          title: "Moduli ya 4: Usimamizi wa Watumiaji na Ruhusa za K"
+          path: moduli-ya-4-usimamizi-wa-watumiaji-na-ruhusa-za-k
+          default: true
+          content:
+            directory: ./moduli-ya-4-usimamizi-wa-watumiaji-na-ruhusa-za-kiusalama-users-and-permissions/moduli-ya-4-usimamizi-wa-watumiaji-na-ruhusa-za-k
+    - type: section
+      key: section-6
+      title: "Moduli ya 5: Kusakinisha Programu na Kudhibiti Mfumo (Package & Process Management)"
+      path: moduli-ya-5-kusakinisha-programu-na-kudhibiti-mfumo-package-and-process-management
+      description: ""
+      children:
+        - type: space
+          key: space-6
+          title: "Moduli ya 5: Kusakinisha Programu na Kudhibiti Mfu"
+          path: moduli-ya-5-kusakinisha-programu-na-kudhibiti-mfu
+          default: true
+          content:
+            directory: ./moduli-ya-5-kusakinisha-programu-na-kudhibiti-mfumo-package-and-process-management/moduli-ya-5-kusakinisha-programu-na-kudhibiti-mfu
+    - type: section
+      key: section-7
+      title: "Moduli ya 6: Mitandao ya Msingi, Bash Scripting, na Mradi wa Kuhitimu (Networking & Capstone)"
+      path: moduli-ya-6-mitandao-ya-msingi-bash-scripting-na-mradi-wa-kuhitimu-networking-and-capstone
+      description: ""
+      children:
+        - type: space
+          key: space-7
+          title: "Moduli ya 6: Mitandao ya Msingi, Bash Scripting, n"
+          path: moduli-ya-6-mitandao-ya-msingi-bash-scripting-n
+          default: true
+          content:
+            directory: ./moduli-ya-6-mitandao-ya-msingi-bash-scripting-na-mradi-wa-kuhitimu-networking-and-capstone/moduli-ya-6-mitandao-ya-msingi-bash-scripting-n
+    - type: section
+      key: section-8
+      title: Viambatisho (Appendices)
+      path: viambatisho-appendices
+      description: Marejeleo ya haraka (Cheat Sheet), kamusi ya istilahi za kiufundi, na viwango vya kimataifa vya Cybersecurity na Linux.
+      children:
+        - type: space
+          key: space-8
+          title: Viambatisho (Appendices)
+          path: viambatisho-appendices
+          default: true
+          content:
+            directory: ./viambatisho-appendices
