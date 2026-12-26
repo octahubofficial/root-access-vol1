@@ -46,8 +46,9 @@
         function(hook) {
           hook.beforeEach(function(md) {
             md = md.replace(/^---[\s\S]*?---\s*/, '');
-            md = md.replace(/\{%\s*hint\s+style="([^"]+)"[^%]*%\}/g, '<div class="gb-hint $1">');
-            md = md.replace(/\{%\s*endhint\s*%\}/g, '</div>');
+            md = md.replace(/\\\s*\n/g, '\n\n');
+            md = md.replace(/\{%\s*hint\s+style="([^"]+)"[^%]*%\}/g, '<div class="gb-hint $1">\n\n');
+            md = md.replace(/\{%\s*endhint\s*%\}/g, '\n\n</div>');
             return md;
           });
         }
@@ -70,4 +71,3 @@
   </script>
 </body>
 </html>
-
